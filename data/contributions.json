@@ -1,20 +1,20 @@
 {
-  "total_contributions": 560,
-  "active_days": 158,
+  "total_contributions": 561,
+  "active_days": 159,
   "avg_per_active_day": 3.5,
   "best_day": {
     "date": "2026-07-27",
     "count": 53
   },
   "current_streak": {
-    "length": 125,
-    "start": "2026-07-27",
-    "end": "2026-11-28"
+    "length": 0,
+    "start": null,
+    "end": null
   },
   "longest_streak": {
-    "length": 125,
+    "length": 126,
     "start": "2026-07-27",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "monthly_totals": [
     {
@@ -67,7 +67,11 @@
     },
     {
       "month": "2026-11",
-      "total": 30
+      "total": 31
+    },
+    {
+      "month": "2026-12",
+      "total": 0
     }
   ],
   "days": [
@@ -1529,6 +1533,14 @@
     },
     {
       "date": "2026-11-29",
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
+      "count": 0
+    },
+    {
+      "date": "2026-12-01",
       "count": 0
     }
   ]
